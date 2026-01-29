@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test para evaluar salud emocional</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { color: #333; }
+        .section { margin-bottom: 20px; }
+        label { display: block; margin: 5px 0; }
+        input[type="radio"] { margin-right: 5px; }
+        #results { display: none; border: 1px solid #ccc; padding: 20px; margin-top: 20px; background: #f9f9f9; }
+        .high { color: red; font-weight: bold; }
+        .medium { color: orange; font-weight: bold; }
+        .low { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Test para evaluar salud emocional</h1>
+    <p>Instrucciones: Lee cada afirmación con atención y marca la opción que mejor describe con qué frecuencia o en qué medida te sientes identificado/a con ella en tu vida cotidiana en una escala de 1 a 5 (1 = Totalmente en desacuerdo, 5 = Totalmente de acuerdo). Responde honestamente. Al final, verás tus resultados.</p>
+    <form id="surveyForm">
+        
+        <div class="section">
+            <h2>Test A</h2>
+            <div>1. A menudo te sientes triste y con un hueco adentro que no se quita nunca.</div>
+            <label><input type="radio" name="A1" value="1">1</label><label><input type="radio" name="A1" value="2">2</label><label><input type="radio" name="A1" value="3">3</label><label><input type="radio" name="A1" value="4">4</label><label><input type="radio" name="A1" value="5">5</label>
+            
+            <div>2. Te cuesta soltar a cualquier persona o cosa; guardas y acumulas muchos objetos, como notas, ropa vieja, etc.</div>
+            <label><input type="radio" name="A2" value="1">1</label><label><input type="radio" name="A2" value="2">2</label><label><input type="radio" name="A2" value="3">3</label><label><input type="radio" name="A2" value="4">4</label><label><input type="radio" name="A2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Tienes reacciones fuertes y fuera de control, como celos o pataletas, cuando alguien podría decidir no estar contigo.</div>
+            <label><input type="radio" name="A3" value="1">1</label><label><input type="radio" name="A3" value="2">2</label><label><input type="radio" name="A3" value="3">3</label><label><input type="radio" name="A3" value="4">4</label><label><input type="radio" name="A3" value="5">5</label>
+            
+            <div>4. No sabes cómo acabar relaciones que ya no son buenas; sientes que no podrás estar solo/a.</div>
+            <label><input type="radio" name="A4" value="1">1</label><label><input type="radio" name="A4" value="2">2</label><label><input type="radio" name="A4" value="3">3</label><label><input type="radio" name="A4" value="4">4</label><label><input type="radio" name="A4" value="5">5</label>
+            
+            <div>5. Sientes que la gente no te quiere y no entiende lo que necesitas.</div>
+            <label><input type="radio" name="A5" value="1">1</label><label><input type="radio" name="A5" value="2">2</label><label><input type="radio" name="A5" value="3">3</label><label><input type="radio" name="A5" value="4">4</label><label><input type="radio" name="A5" value="5">5</label>
+            
+            <div>6. Te has sentido culpable por los comportamientos violentos o groseros de tu pareja.</div>
+            <label><input type="radio" name="A6" value="1">1</label><label><input type="radio" name="A6" value="2">2</label><label><input type="radio" name="A6" value="3">3</label><label><input type="radio" name="A6" value="4">4</label><label><input type="radio" name="A6" value="5">5</label>
+            
+            <div>7. Siempre sientes que nada es suficiente.</div>
+            <label><input type="radio" name="A7" value="1">1</label><label><input type="radio" name="A7" value="2">2</label><label><input type="radio" name="A7" value="3">3</label><label><input type="radio" name="A7" value="4">4</label><label><input type="radio" name="A7" value="5">5</label>
+            
+            <div>8. Te cuesta poner reglas claras y pedir directamente lo que quieres.</div>
+            <label><input type="radio" name="A8" value="1">1</label><label><input type="radio" name="A8" value="2">2</label><label><input type="radio" name="A8" value="3">3</label><label><input type="radio" name="A8" value="4">4</label><label><input type="radio" name="A8" value="5">5</label>
+            
+            <div>9. Sueles tener relaciones donde dependes de alguien o alguien depende de ti.</div>
+            <label><input type="radio" name="A9" value="1">1</label><label><input type="radio" name="A9" value="2">2</label><label><input type="radio" name="A9" value="3">3</label><label><input type="radio" name="A9" value="4">4</label><label><input type="radio" name="A9" value="5">5</label>
+            
+            <div>10. Pides todo el tiempo que te digan que te quieren y que se quedarán contigo.</div>
+            <label><input type="radio" name="A10" value="1">1</label><label><input type="radio" name="A10" value="2">2</label><label><input type="radio" name="A10" value="3">3</label><label><input type="radio" name="A10" value="4">4</label><label><input type="radio" name="A10" value="5">5</label>
+            
+            <div>11. Vives esperando que algo bueno pase y cambie mágicamente a las personas o situaciones.</div>
+            <label><input type="radio" name="A11" value="1">1</label><label><input type="radio" name="A11" value="2">2</label><label><input type="radio" name="A11" value="3">3</label><label><input type="radio" name="A11" value="4">4</label><label><input type="radio" name="A11" value="5">5</label>
+        </div>
+        
+        <div class="section">
+            <h2>Test R</h2>
+            <!-- Agrega los 11 ítems de R de manera similar a A -->
+            <div>1. En tu vida has sentido mucho que no encajas en ningún lugar, como con tu familia o en la escuela.</div>
+            <label><input type="radio" name="R1" value="1">1</label><label><input type="radio" name="R1" value="2">2</label><label><input type="radio" name="R1" value="3">3</label><label><input type="radio" name="R1" value="4">4</label><label><input type="radio" name="R1" value="5">5</label>
+            <div>2. Prefieres estar solo/a; no aguantas estar siempre con gente.</div>
+            <label><input type="radio" name="R2" value="1">1</label><label><input type="radio" name="R2" value="2">2</label><label><input type="radio" name="R2" value="3">3</label><label><input type="radio" name="R2" value="4">4</label><label><input type="radio" name="R2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Te ven bien solo si haces las cosas perfectas; te importa mucho lo que piensen los demás de ti.</div>
+            <label><input type="radio" name="R3" value="1">1</label><label><input type="radio" name="R3" value="2">2</label><label><input type="radio" name="R3" value="3">3</label><label><input type="radio" name="R3" value="4">4</label><label><input type="radio" name="R3" value="5">5</label>
+            
+            <div>4. Te cuesta pedir lo que necesitas, pero cuando te piden algo das todo por ayudar.</div>
+            <label><input type="radio" name="R4" value="1">1</label><label><input type="radio" name="R4" value="2">2</label><label><input type="radio" name="R4" value="3">3</label><label><input type="radio" name="R4" value="4">4</label><label><input type="radio" name="R4" value="5">5</label>
+            
+            <div>5. Relacionarte con personas de tu mismo sexo siempre ha sido complicado.</div>
+            <label><input type="radio" name="R5" value="1">1</label><label><input type="radio" name="R5" value="2">2</label><label><input type="radio" name="R5" value="3">3</label><label><input type="radio" name="R5" value="4">4</label><label><input type="radio" name="R5" value="5">5</label>
+            
+            <div>6. Cuando las cosas van bien, piensas que algo malo va a pasar y terminas arruinándolo.</div>
+            <label><input type="radio" name="R6" value="1">1</label><label><input type="radio" name="R6" value="2">2</label><label><input type="radio" name="R6" value="3">3</label><label><input type="radio" name="R6" value="4">4</label><label><input type="radio" name="R6" value="5">5</label>
+            
+            <div>7. Te comparas con otros, queriendo ser el mejor o revisando tus errores antes de que te los digan.</div>
+            <label><input type="radio" name="R7" value="1">1</label><label><input type="radio" name="R7" value="2">2</label><label><input type="radio" name="R7" value="3">3</label><label><input type="radio" name="R7" value="4">4</label><label><input type="radio" name="R7" value="5">5</label>
+            
+            <div>8. Sientes que tienes un mundo propio en tu cabeza y pasas mucho tiempo pensando en él.</div>
+            <label><input type="radio" name="R8" value="1">1</label><label><input type="radio" name="R8" value="2">2</label><label><input type="radio" name="R8" value="3">3</label><label><input type="radio" name="R8" value="4">4</label><label><input type="radio" name="R8" value="5">5</label>
+            
+            <div>9. Te cuesta creer que eres importante para la gente.</div>
+            <label><input type="radio" name="R9" value="1">1</label><label><input type="radio" name="R9" value="2">2</label><label><input type="radio" name="R9" value="3">3</label><label><input type="radio" name="R9" value="4">4</label><label><input type="radio" name="R9" value="5">5</label>
+            
+            <div>10. Sueles rechazar a otros y rechazarte a ti mismo/a; relacionarte te da miedo.</div>
+            <label><input type="radio" name="R10" value="1">1</label><label><input type="radio" name="R10" value="2">2</label><label><input type="radio" name="R10" value="3">3</label><label><input type="radio" name="R10" value="4">4</label><label><input type="radio" name="R10" value="5">5</label>
+            
+            <div>11. Dudas mucho de lo que puedes hacer; te cuesta confiar en tus habilidades.</div>
+            <label><input type="radio" name="R11" value="1">1</label><label><input type="radio" name="R11" value="2">2</label><label><input type="radio" name="R11" value="3">3</label><label><input type="radio" name="R11" value="4">4</label><label><input type="radio" name="R11" value="5">5</label>
+        </div>
+
+            <!-- ... (repite para R2 a R11) -->
+        </div>
+        
+        <!-- Repite la estructura para H, T, I y M. Para brevidad, no copio todos los ítems aquí, pero en tu archivo HTML debes incluirlos todos exactamente como los proporcionaste. -->
+        
+        <div class="section">
+            <h2>Test H</h2>
+            <!-- Ítems de H -->
+	<div>1. Eres experto en cuidar a otros y cargar con sus problemas.</div>
+            <label><input type="radio" name="H1" value="1">1</label><label><input type="radio" name="H1" value="2">2</label><label><input type="radio" name="H1" value="3">3</label><label><input type="radio" name="H1" value="4">4</label><label><input type="radio" name="H1" value="5">5</label>
+            
+            <div>2. A veces haces cosas grandes por la gente, pero no las harías por ti mismo/a.</div>
+            <label><input type="radio" name="H2" value="1">1</label><label><input type="radio" name="H2" value="2">2</label><label><input type="radio" name="H2" value="3">3</label><label><input type="radio" name="H2" value="4">4</label><label><input type="radio" name="H2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Te da miedo estar solo/a y prefieres que alguien te diga qué hacer.</div>
+            <label><input type="radio" name="H3" value="1">1</label><label><input type="radio" name="H3" value="2">2</label><label><input type="radio" name="H3" value="3">3</label><label><input type="radio" name="H3" value="4">4</label><label><input type="radio" name="H3" value="5">5</label>
+            
+            <div>4. Tu cuerpo te hace sentir mal y lo criticas todo el tiempo.</div>
+            <label><input type="radio" name="H4" value="1">1</label><label><input type="radio" name="H4" value="2">2</label><label><input type="radio" name="H4" value="3">3</label><label><input type="radio" name="H4" value="4">4</label><label><input type="radio" name="H4" value="5">5</label>
+            
+            <div>5. Sientes que la gente que te rodea espera mucho de ti.</div>
+            <label><input type="radio" name="H5" value="1">1</label><label><input type="radio" name="H5" value="2">2</label><label><input type="radio" name="H5" value="3">3</label><label><input type="radio" name="H5" value="4">4</label><label><input type="radio" name="H5" value="5">5</label>
+            
+            <div>6. Te cuesta cuidar de ti, como ir al doctor, comer bien o hacer ejercicio.</div>
+            <label><input type="radio" name="H6" value="1">1</label><label><input type="radio" name="H6" value="2">2</label><label><input type="radio" name="H6" value="3">3</label><label><input type="radio" name="H6" value="4">4</label><label><input type="radio" name="H6" value="5">5</label>
+            
+            <div>7. Hablar de sexo es un tema que te da vergüenza en tu vida.</div>
+            <label><input type="radio" name="H7" value="1">1</label><label><input type="radio" name="H7" value="2">2</label><label><input type="radio" name="H7" value="3">3</label><label><input type="radio" name="H7" value="4">4</label><label><input type="radio" name="H7" value="5">5</label>
+            
+            <div>8. Tienes hábitos que te lastiman, como comer demasiado, no comer, fumar, aguantarte para ir al baño o sacrificarte por otros.</div>
+            <label><input type="radio" name="H8" value="1">1</label><label><input type="radio" name="H8" value="2">2</label><label><input type="radio" name="H8" value="3">3</label><label><input type="radio" name="H8" value="4">4</label><label><input type="radio" name="H8" value="5">5</label>
+            
+            <div>9. Decir lo que sientes, piensas o necesitas te da pena; sueles quedarte callado/a.</div>
+            <label><input type="radio" name="H9" value="1">1</label><label><input type="radio" name="H9" value="2">2</label><label><input type="radio" name="H9" value="3">3</label><label><input type="radio" name="H9" value="4">4</label><label><input type="radio" name="H9" value="5">5</label>
+            
+            <div>10. Sientes que das mucho y la gente no te da lo mismo; muchas veces abusan de ti.</div>
+            <label><input type="radio" name="H10" value="1">1</label><label><input type="radio" name="H10" value="2">2</label><label><input type="radio" name="H10" value="3">3</label><label><input type="radio" name="H10" value="4">4</label><label><input type="radio" name="H10" value="5">5</label>
+            
+            <div>11. A menudo sientes lástima o vergüenza por otros e intentas ayudarlos.</div>
+            <label><input type="radio" name="H11" value="1">1</label><label><input type="radio" name="H11" value="2">2</label><label><input type="radio" name="H11" value="3">3</label><label><input type="radio" name="H11" value="4">4</label><label><input type="radio" name="H11" value="5">5</label>
+
+        </div>
+        
+        <div class="section">
+            <h2>Test T</h2>
+            <!-- Ítems de T -->
+	<div>1. No confías en la gente en general; primero desconfías de todos hasta que prueben lo contrario.</div>
+            <label><input type="radio" name="T1" value="1">1</label><label><input type="radio" name="T1" value="2">2</label><label><input type="radio" name="T1" value="3">3</label><label><input type="radio" name="T1" value="4">4</label><label><input type="radio" name="T1" value="5">5</label>
+            
+            <div>2. A menudo piensas con miedo que algo malo va a pasar, como que te engañen o te mientan.</div>
+            <label><input type="radio" name="T2" value="1">1</label><label><input type="radio" name="T2" value="2">2</label><label><input type="radio" name="T2" value="3">3</label><label><input type="radio" name="T2" value="4">4</label><label><input type="radio" name="T2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Tienes habilidades para convencer, influir o motivar a otros.</div>
+            <label><input type="radio" name="T3" value="1">1</label><label><input type="radio" name="T3" value="2">2</label><label><input type="radio" name="T3" value="3">3</label><label><input type="radio" name="T3" value="4">4</label><label><input type="radio" name="T3" value="5">5</label>
+            
+            <div>4. Vas muy rápido en todo y no aguantas a los que van lento.</div>
+            <label><input type="radio" name="T4" value="1">1</label><label><input type="radio" name="T4" value="2">2</label><label><input type="radio" name="T4" value="3">3</label><label><input type="radio" name="T4" value="4">4</label><label><input type="radio" name="T4" value="5">5</label>
+            
+            <div>5. Crees que siempre tienes razón y te cuesta aceptar que no.</div>
+            <label><input type="radio" name="T5" value="1">1</label><label><input type="radio" name="T5" value="2">2</label><label><input type="radio" name="T5" value="3">3</label><label><input type="radio" name="T5" value="4">4</label><label><input type="radio" name="T5" value="5">5</label>
+            
+            <div>6. Te asusta mucho que te mientan; te pones nervioso/a con eso.</div>
+            <label><input type="radio" name="T6" value="1">1</label><label><input type="radio" name="T6" value="2">2</label><label><input type="radio" name="T6" value="3">3</label><label><input type="radio" name="T6" value="4">4</label><label><input type="radio" name="T6" value="5">5</label>
+            
+            <div>7. Te cuesta ser débil y aceptar ayuda.</div>
+            <label><input type="radio" name="T7" value="1">1</label><label><input type="radio" name="T7" value="2">2</label><label><input type="radio" name="T7" value="3">3</label><label><input type="radio" name="T7" value="4">4</label><label><input type="radio" name="T7" value="5">5</label>
+            
+            <div>8. Tu mente va muy rápido; estás en muchas cosas a la vez y siempre piensas en el futuro.</div>
+            <label><input type="radio" name="T8" value="1">1</label><label><input type="radio" name="T8" value="2">2</label><label><input type="radio" name="T8" value="3">3</label><label><input type="radio" name="T8" value="4">4</label><label><input type="radio" name="T8" value="5">5</label>
+            
+            <div>9. Te gusta ser líder y te enojas cuando las cosas no salen como quieres o hay sorpresas.</div>
+            <label><input type="radio" name="T9" value="1">1</label><label><input type="radio" name="T9" value="2">2</label><label><input type="radio" name="T9" value="3">3</label><label><input type="radio" name="T9" value="4">4</label><label><input type="radio" name="T9" value="5">5</label>
+            
+            <div>10. No sabes manejar lo incierto y te da mucha ansiedad.</div>
+            <label><input type="radio" name="T10" value="1">1</label><label><input type="radio" name="T10" value="2">2</label><label><input type="radio" name="T10" value="3">3</label><label><input type="radio" name="T10" value="4">4</label><label><input type="radio" name="T10" value="5">5</label>
+            
+            <div>11. Te importa mucho la lealtad, la responsabilidad y la fidelidad, aunque no siempre las cumples.</div>
+            <label><input type="radio" name="T11" value="1">1</label><label><input type="radio" name="T11" value="2">2</label><label><input type="radio" name="T11" value="3">3</label><label><input type="radio" name="T11" value="4">4</label><label><input type="radio" name="T11" value="5">5</label>
+
+
+        </div>
+        
+        <div class="section">
+            <h2>Test I</h2>
+            <!-- Ítems de I -->
+	<div>1. Te sientes rígido/a y ves las cosas solo en blanco o negro; los tonos medios te cuestan.</div>
+            <label><input type="radio" name="I1" value="1">1</label><label><input type="radio" name="I1" value="2">2</label><label><input type="radio" name="I1" value="3">3</label><label><input type="radio" name="I1" value="4">4</label><label><input type="radio" name="I1" value="5">5</label>
+            
+            <div>2. Palabras como "todo", "nunca", "siempre" o "nadie" las usas mucho en tu forma de pensar.</div>
+            <label><input type="radio" name="I2" value="1">1</label><label><input type="radio" name="I2" value="2">2</label><label><input type="radio" name="I2" value="3">3</label><label><input type="radio" name="I2" value="4">4</label><label><input type="radio" name="I2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Casi nunca te permites sentir o compartir tus emociones.</div>
+            <label><input type="radio" name="I3" value="1">1</label><label><input type="radio" name="I3" value="2">2</label><label><input type="radio" name="I3" value="3">3</label><label><input type="radio" name="I3" value="4">4</label><label><input type="radio" name="I3" value="5">5</label>
+            
+            <div>4. El orden, las reglas, el mérito y el esfuerzo son lo más importante en tu vida.</div>
+            <label><input type="radio" name="I4" value="1">1</label><label><input type="radio" name="I4" value="2">2</label><label><input type="radio" name="I4" value="3">3</label><label><input type="radio" name="I4" value="4">4</label><label><input type="radio" name="I4" value="5">5</label>
+            
+            <div>5. Eres crítico/a contigo y buscas siempre hacer lo correcto.</div>
+            <label><input type="radio" name="I5" value="1">1</label><label><input type="radio" name="I5" value="2">2</label><label><input type="radio" name="I5" value="3">3</label><label><input type="radio" name="I5" value="4">4</label><label><input type="radio" name="I5" value="5">5</label>
+            
+            <div>6. Te gusta cumplir metas y retos, sin importar si te toma mucho tiempo o afecta tu salud.</div>
+            <label><input type="radio" name="I6" value="1">1</label><label><input type="radio" name="I6" value="2">2</label><label><input type="radio" name="I6" value="3">3</label><label><input type="radio" name="I6" value="4">4</label><label><input type="radio" name="I6" value="5">5</label>
+            
+            <div>7. Te cuesta aceptar ayuda porque crees que nadie lo hará mejor que tú y terminarías haciéndolo de todos modos.</div>
+            <label><input type="radio" name="I7" value="1">1</label><label><input type="radio" name="I7" value="2">2</label><label><input type="radio" name="I7" value="3">3</label><label><input type="radio" name="I7" value="4">4</label><label><input type="radio" name="I7" value="5">5</label>
+            
+            <div>8. Cuando ves un error tuyo, lo cambias de inmediato; no te gusta equivocarte.</div>
+            <label><input type="radio" name="I8" value="1">1</label><label><input type="radio" name="I8" value="2">2</label><label><input type="radio" name="I8" value="3">3</label><label><input type="radio" name="I8" value="4">4</label><label><input type="radio" name="I8" value="5">5</label>
+            
+            <div>9. Tienes actitudes de defensa y tu primera reacción es atacar.</div>
+            <label><input type="radio" name="I9" value="1">1</label><label><input type="radio" name="I9" value="2">2</label><label><input type="radio" name="I9" value="3">3</label><label><input type="radio" name="I9" value="4">4</label><label><input type="radio" name="I9" value="5">5</label>
+            
+            <div>10. No lo dices, pero te gusta controlar todo lo que haces y a las personas con las que estás.</div>
+            <label><input type="radio" name="I10" value="1">1</label><label><input type="radio" name="I10" value="2">2</label><label><input type="radio" name="I10" value="3">3</label><label><input type="radio" name="I10" value="4">4</label><label><input type="radio" name="I10" value="5">5</label>
+            
+            <div>11. Niegas el dolor; eres fuerte pase lo que pase.</div>
+            <label><input type="radio" name="I11" value="1">1</label><label><input type="radio" name="I11" value="2">2</label><label><input type="radio" name="I11" value="3">3</label><label><input type="radio" name="I11" value="4">4</label><label><input type="radio" name="I11" value="5">5</label>
+
+        </div>
+        
+        <div class="section">
+            <h2>Test M</h2>
+            <div>1. Reconozco fácilmente mis emociones y sé por qué las siento.</div>
+            <label><input type="radio" name="M1" value="1">1</label><label><input type="radio" name="M1" value="2">2</label><label><input type="radio" name="M1" value="3">3</label><label><input type="radio" name="M1" value="4">4</label><label><input type="radio" name="M1" value="5">5</label>
+            
+            <div>2. Controlo mis impulsos y no actúo sin pensar cuando estoy enojado/a o triste.</div>
+            <label><input type="radio" name="M2" value="1">1</label><label><input type="radio" name="M2" value="2">2</label><label><input type="radio" name="M2" value="3">3</label><label><input type="radio" name="M2" value="4">4</label><label><input type="radio" name="M2" value="5">5</label>
+            
+            <!-- Agrega los demás ítems de A de manera similar -->
+            <div>3. Entiendo cómo se sienten los demás y me pongo en su lugar.</div>
+            <label><input type="radio" name="M3" value="1">1</label><label><input type="radio" name="M3" value="2">2</label><label><input type="radio" name="M3" value="3">3</label><label><input type="radio" name="M3" value="4">4</label><label><input type="radio" name="M3" value="5">5</label>
+            
+            <div>4. Manejo bien el estrés y me recupero rápido de problemas.</div>
+            <label><input type="radio" name="M4" value="1">1</label><label><input type="radio" name="M4" value="2">2</label><label><input type="radio" name="M4" value="3">3</label><label><input type="radio" name="M4" value="4">4</label><label><input type="radio" name="M4" value="5">5</label>
+            
+            <div>5. Expreso mis sentimientos de forma clara y calmada, sin herir a otros.</div>
+            <label><input type="radio" name="M5" value="1">1</label><label><input type="radio" name="M5" value="2">2</label><label><input type="radio" name="M5" value="3">3</label><label><input type="radio" name="M5" value="4">4</label><label><input type="radio" name="M5" value="5">5</label>
+            
+            <div>6. Mantengo relaciones sanas donde doy y recibo por igual.</div>
+            <label><input type="radio" name="M6" value="1">1</label><label><input type="radio" name="M6" value="2">2</label><label><input type="radio" name="M6" value="3">3</label><label><input type="radio" name="M6" value="4">4</label><label><input type="radio" name="M6" value="5">5</label>
+            
+            <div>7. Acepto mis errores y aprendo de ellos sin culparme demasiado.</div>
+            <label><input type="radio" name="M7" value="1">1</label><label><input type="radio" name="M7" value="2">2</label><label><input type="radio" name="M7" value="3">3</label><label><input type="radio" name="M7" value="4">4</label><label><input type="radio" name="M7" value="5">5</label>
+            
+            <div>8. Me motivo a mí mismo/a para seguir adelante, incluso cuando las cosas son difíciles.</div>
+            <label><input type="radio" name="M8" value="1">1</label><label><input type="radio" name="M8" value="2">2</label><label><input type="radio" name="M8" value="3">3</label><label><input type="radio" name="M8" value="4">4</label><label><input type="radio" name="M8" value="5">5</label>
+            
+            <div>9. Escucho a los demás sin interrumpir y respeto sus opiniones diferentes.</div>
+            <label><input type="radio" name="M9" value="1">1</label><label><input type="radio" name="M9" value="2">2</label><label><input type="radio" name="M9" value="3">3</label><label><input type="radio" name="M9" value="4">4</label><label><input type="radio" name="M9" value="5">5</label>
+            
+            <div>10. Regulo mis emociones para no dejar que afecten mi trabajo o decisiones.</div>
+            <label><input type="radio" name="M10" value="1">1</label><label><input type="radio" name="M10" value="2">2</label><label><input type="radio" name="M10" value="3">3</label><label><input type="radio" name="M10" value="4">4</label><label><input type="radio" name="M10" value="5">5</label>
+            
+            <div>11. Siento equilibrio interior y manejo cambios sin ansiedad extrema.</div>
+            <label><input type="radio" name="M11" value="1">1</label><label><input type="radio" name="M11" value="2">2</label><label><input type="radio" name="M11" value="3">3</label><label><input type="radio" name="M11" value="4">4</label><label><input type="radio" name="M11" value="5">5</label>
+
+        </div>
+
+<div style="margin: 20px 0; padding: 15px; background: #f0f8ff; border: 1px solid #ccc; border-radius: 8px;">
+    <p style="font-weight: bold; margin-bottom: 10px;">Opcional: Deja tus datos si quieres recibir un resumen por correo o que te contactemos</p>
+    
+    <label for="nombre">Tu nombre (opcional):</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana López" style="width: 100%; padding: 8px; margin: 5px 0 15px 0; border: 1px solid #999; border-radius: 4px;">
+
+    <label for="email">Tu correo electrónico (opcional):</label><br>
+    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" style="width: 100%; padding: 8px; margin: 5px 0; border: 1px solid #999; border-radius: 4px;">
+    
+    <small style="color: #666; display: block; margin-top: 5px;">Tus datos son confidenciales y solo se usarán para enviarte resultados o seguimiento si lo solicitas.</small>
+</div>
+        
+        <button type="button" onclick="calculateResults()">Enviar y Ver Resultados</button>
+    </form>
+    
+    <div id="results">
+        <h2>Tus Resultados</h2>
+        <p id="summary"></p>
+        <p id="details"></p>
+        <p><strong>Disclaimer:</strong> Esta es una autoevaluación orientativa, no un diagnóstico clínico. Consulta a un profesional de la salud mental para un análisis profundo.</p>
+    </div>
+    
+    <script>
+        function calculateResults() {
+            const form = document.getElementById('surveyForm');
+            const resultsDiv = document.getElementById('results');
+            const summaryP = document.getElementById('summary');
+            const detailsP = document.getElementById('details');
+            
+            // Calcular puntuaciones
+            const tests = ['A', 'R', 'H', 'T', 'I', 'M'];
+            const scores = {};
+            tests.forEach(test => {
+                scores[test] = 0;
+                for (let i = 1; i <= 11; i++) {
+                    const name = test + i;
+                    const selected = form.querySelector(`input[name="${name}"]:checked`);
+                    if (selected) {
+                        scores[test] += parseInt(selected.value);
+                    }
+                }
+            });
+            
+            // Validar si todos están respondidos (opcional, pero recomendado)
+            let complete = true;
+            tests.forEach(test => {
+                if (scores[test] < 11) complete = false; // Mínimo si todos 1
+            });
+            if (!complete) {
+                alert('Por favor, responde todas las preguntas.');
+                return;
+            }
+            
+            // Encontrar herida(s) más alta(s)
+            const wounds = {A: 'Abandono', R: 'Rechazo', H: 'Humillación', T: 'Traición', I: 'Injusticia'};
+            const woundScores = Object.fromEntries(Object.entries(scores).filter(([key]) => key !== 'M'));
+            const maxWoundScore = Math.max(...Object.values(woundScores));
+            const highWounds = Object.entries(wounds).filter(([key, name]) => woundScores[key] === maxWoundScore).map(([key, name]) => name);
+            
+            // Niveles
+            function getLevel(score) {
+                if (score <= 25) return 'baja';
+                if (score <= 40) return 'media';
+                return 'alta';
+            }
+            function getClass(level) {
+                if (level === 'alta') return 'high'; // Para heridas alta es preocupante
+                if (level === 'media') return 'medium';
+                return 'low';
+            }
+            const maturityLevel = getLevel(scores.M);
+            const maturityClass = maturityLevel === 'alta' ? 'low' : (maturityLevel === 'media' ? 'medium' : 'high'); // Inverso para madurez: alta es buena (verde)
+            
+            // Resumen como en el ejemplo
+            let summary = `De acuerdo con tus respuestas, tienes una puntuación ${getLevel(maxWoundScore)} para una posible herida de ${highWounds.join(' y ')}, y además un ${maturityLevel} nivel de madurez emocional. `;
+            summary += 'Se sugiere que puedas buscar consejería o ayuda profesional para un análisis más profundo y un acompañamiento más constante.';
+            summaryP.innerHTML = summary;
+            
+            // Detalles
+            let details = '<ul>';
+            Object.entries(wounds).forEach(([key, name]) => {
+                const level = getLevel(scores[key]);
+                details += `<li>Herida de ${name}: ${scores[key]} puntos (<span class="${getClass(level)}">${level}</span>)</li>`;
+            });
+            details += `<li>Madurez Emocional: ${scores.M} puntos (<span class="${maturityClass}">${maturityLevel}</span>)</li>`;
+            details += '</ul>';
+            detailsP.innerHTML = details;
+            
+            resultsDiv.style.display = 'block';
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+    </script>
+</body>
+</html>
